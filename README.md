@@ -1,23 +1,38 @@
-# Tarkov MiniMap Lite 1.3
+# Tarkov MiniMap Lite
 
-A Windows x64 minimap for Escape from Tarkov. It reads local game logs to switch maps and uses coordinate-bearing screenshot filenames to update position and heading. Quest lookup and item collection work offline.
+《逃离塔科夫》的 Windows 离线小地图。读取本地游戏日志自动切图，按游戏内截图键更新位置和朝向。内置**任务搜索**、地图任务点和物品收集进度。
 
-[Download v1.3.0](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/tag/v1.3.0)
+## 下载 Windows 版
 
-| Download | Interface |
-| --- | --- |
-| Simplified-Chinese | Fixed to 简体中文 |
-| Multilingual | Simplified Chinese and English. Starts with the Windows display language. Use the tray icon’s **Language / 语言** menu to change it. |
+需要 Windows x64 和 .NET Framework 4.8。
 
-Extract the ZIP, keep the folder together and open `TarkovMiniMapLite.exe`. Select the game's Screenshots and Logs folders from the tray menu if needed. Use borderless window mode. Take a screenshot using the game's screenshot key to update the position. Use **Ctrl+Alt+M** to toggle the overlay and **Ctrl+Alt+Q** for quest lookup.
+| 版本 | 界面 | 下载 |
+| --- | --- | --- |
+| 简体中文版 | 固定简体中文 | [中文版 ZIP](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/download/v1.3.0/TarkovMiniMap-Lite-v1.3.0-Windows-x64-Simplified-Chinese.zip) |
+| 多语言版 | 简体中文 / English，默认跟随 Windows 显示语言 | [多语言版 ZIP](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/download/v1.3.0/TarkovMiniMap-Lite-v1.3.0-Windows-x64-Multilingual.zip) |
 
-The language setting is saved in `minimap.ini`. English mode uses the English quest title when provided. Map labels, quest details and item data without translations retain their original text. The two editions share local collection progress.
+两个下载包都在 [v1.3.0 发布页](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/tag/v1.3.0)。
 
-## 简体中文
+## 功能
 
-从上面的发布页下载并解压。中文版界面固定为简体中文。多语言版首次启动跟随 Windows 显示语言，可以在托盘图标的「语言 / Language」菜单中切换，设置会保存。英文任务名称使用数据中已有的译名，其余缺少译文的数据保留原文。截图和日志目录可通过托盘菜单设置。
+- **小地图与全图浏览**。游戏日志写入新场景时自动切图。支持缩放、拖动、查看地名和撤离点，也可以手动选图。
+- **离线任务搜索**。按 **Ctrl+Alt+Q** 打开任务查询。支持按中英文任务名搜索，按当前地图筛选，查看目标、所需物品和前置任务。有固定点位的任务可以在地图上标出。
+- **物品收集**。跟踪任务和藏身处需求，可以筛选战局中找到（FIR）的物品。两个版本共享本地收集进度。
+- **语言切换**。多语言版可在托盘的「语言 / Language」菜单中切换，选择保存在 `minimap.ini`。英文模式会优先显示已有的英文任务名，未翻译的数据保留原文。
 
-地图及标记沿用原项目的离线资料，来源说明见运行包内的《使用说明》。
+## 快速开始
+
+1. 解压整个 ZIP，双击 `TarkovMiniMapLite.exe`。若旧版仍在运行，先从托盘退出旧版。
+2. 在游戏中使用无边框窗口。如果程序未找到目录，从托盘的「文件夹设置」选择游戏的 Screenshots 和 Logs 文件夹。
+3. 进图时会尝试自动切图。按游戏自己的截图键更新位置和朝向。按 **Ctrl+Alt+M** 显示或隐藏小地图。
+
+地图和标记的来源说明见运行包内的《使用说明》。
+
+## English
+
+An offline Windows minimap for Escape from Tarkov with automatic map switching from local game logs, position and heading updates from in-game screenshot filenames, **offline quest search**, quest map markers, and item collection tracking.
+
+Download the [multilingual edition](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/download/v1.3.0/TarkovMiniMap-Lite-v1.3.0-Windows-x64-Multilingual.zip), extract the full folder, and run `TarkovMiniMapLite.exe`. Use borderless window mode and select the game's Screenshots and Logs folders from the tray menu if needed. Press **Ctrl+Alt+Q** for quest search or **Ctrl+Alt+M** to toggle the overlay. Use **Language / 语言** in the tray menu to change the interface language. Data without translations is shown in its original language.
 
 ## 构建与自测
 
