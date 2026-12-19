@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="AlreadyRunning" xml:space="preserve">
+    <value>小地图已在运行。切换版本前请从托盘退出原程序。</value>
+  </data>
+  <data name="NoValidMaps" xml:space="preserve">
+    <value>maps.txt 中没有有效地图</value>
+  </data>
+  <data name="TaskLookup" xml:space="preserve">
+    <value>任务查询</value>
+  </data>
+  <data name="NoQuestLocation" xml:space="preserve">
+    <value>这个任务没有固定地图点位（「不限制地图」类任务）。</value>
+  </data>
+  <data name="NoMapImage" xml:space="preserve">
+    <value>没有这张地图的底图</value>
+  </data>
+  <data name="PreviousShot" xml:space="preserve">
+    <value>上次 </value>
+  </data>
+  <data name="MapUnavailable" xml:space="preserve">
+    <value>暂无对应底图&#13;&#10;</value>
+  </data>
+  <data name="PickMapHint" xml:space="preserve">
+    <value>&#13;&#10;右键可手动选图</value>
+  </data>
+  <data name="OutsideMap" xml:space="preserve">
+    <value>位置超出「</value>
+  </data>
+  <data name="OutsideMapHint" xml:space="preserve">
+    <value>」&#13;&#10;请截图或右键切图</value>
+  </data>
+  <data name="MapImageFailed" xml:space="preserve">
+    <value>底图读取失败&#13;&#10;</value>
+  </data>
+  <data name="WaitingForScene" xml:space="preserve">
+    <value>等待进图日志</value>
+  </data>
+  <data name="LogsNotFound" xml:space="preserve">
+    <value>未找到日志目录</value>
+  </data>
+  <data name="UpdatePositionHint" xml:space="preserve">
+    <value>&#13;&#10;按截图键更新位置</value>
+  </data>
+  <data name="ShotsNotFoundHint" xml:space="preserve">
+    <value>未找到截图目录&#13;&#10;右键选择截图文件夹</value>
+  </data>
+  <data name="TakeScreenshotShort" xml:space="preserve">
+    <value> · 请截图</value>
+  </data>
+  <data name="TakeScreenshot" xml:space="preserve">
+    <value> · 按截图键定位</value>
+  </data>
+  <data name="Browsing" xml:space="preserve">
+    <value>浏览 · </value>
+  </data>
+  <data name="QuestLocation" xml:space="preserve">
+    <value>任务点位：</value>
+  </data>
+  <data name="BackToPositionHint" xml:space="preserve">
+    <value>　（右键→返回我的位置）</value>
+  </data>
+  <data name="ToggleOverlay" xml:space="preserve">
+    <value>显示/隐藏 (Ctrl+Alt+M)</value>
+  </data>
+  <data name="TemporaryMapMenu" xml:space="preserve">
+    <value>临时选图（下局自动切换）</value>
+  </data>
+  <data name="ManualMapMenu" xml:space="preserve">
+    <value>手动选图</value>
+  </data>
+  <data name="AutoMap" xml:space="preserve">
+    <value>进图自动切换（读游戏日志）</value>
+  </data>
+  <data name="ChooseLogsHint" xml:space="preserve">
+    <value>未找到日志目录，请在文件夹设置中指定</value>
+  </data>
+  <data name="RetryingLogs" xml:space="preserve">
+    <value>日志读取失败，正在重试</value>
+  </data>
+  <data name="WaitingForLog" xml:space="preserve">
+    <value>等待游戏创建应用日志</value>
+  </data>
+  <data name="TemporaryMapStatus" xml:space="preserve">
+    <value>临时选图 · </value>
+  </data>
+  <data name="NoImageStatus" xml:space="preserve">
+    <value>暂无底图 · </value>
+  </data>
+  <data name="DetectedMapStatus" xml:space="preserve">
+    <value>已识别 · </value>
+  </data>
+  <data name="RotateWithHeading" xml:space="preserve">
+    <value>随朝向旋转</value>
+  </data>
+  <data name="OnlyInGame" xml:space="preserve">
+    <value>仅游戏内显示</value>
+  </data>
+  <data name="ShowQuestMarkers" xml:space="preserve">
+    <value>显示任务点</value>
+  </data>
+  <data name="ShowMapLabels" xml:space="preserve">
+    <value>显示地名标注</value>
+  </data>
+  <data name="ShowExtractNames" xml:space="preserve">
+    <value>显示撤离点名称</value>
+  </data>
+  <data name="LockPosition" xml:space="preserve">
+    <value>锁定位置</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>开机自启动</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="Opacity" xml:space="preserve">
+    <value>不透明度</value>
+  </data>
+  <data name="FolderSettings" xml:space="preserve">
+    <value>文件夹设置</value>
+  </data>
+  <data name="ChooseShotsFolder" xml:space="preserve">
+    <value>选择截图文件夹…</value>
+  </data>
+  <data name="ShotsFolderDescription" xml:space="preserve">
+    <value>选择塔科夫保存 PNG 截图的目录</value>
+  </data>
+  <data name="ChooseLogFolder" xml:space="preserve">
+    <value>选择游戏日志文件夹…</value>
+  </data>
+  <data name="LogFolderDescription" xml:space="preserve">
+    <value>选择含有 log_* 子目录的 Logs 文件夹</value>
+  </data>
+  <data name="OpenShotsFolder" xml:space="preserve">
+    <value>打开截图文件夹</value>
+  </data>
+  <data name="ReloadSettings" xml:space="preserve">
+    <value>重载配置</value>
+  </data>
+  <data name="ResetPosition" xml:space="preserve">
+    <value>重置窗口位置</value>
+  </data>
+  <data name="ReloadMarkers" xml:space="preserve">
+    <value>重载标记 (markers.txt)</value>
+  </data>
+  <data name="QuestLookupShortcut" xml:space="preserve">
+    <value>任务查询 (Ctrl+Alt+Q)</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>物品收集</value>
+  </data>
+  <data name="BrowseWholeMap" xml:space="preserve">
+    <value>浏览全图（看全貌 / 规划路线）</value>
+  </data>
+  <data name="ReturnToPosition" xml:space="preserve">
+    <value>返回我的位置</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="QuestWindowTitle" xml:space="preserve">
+    <value>任务查询 — Tarkov MiniMap</value>
+  </data>
+  <data name="CurrentMapOnly" xml:space="preserve">
+    <value>只显示当前地图</value>
+  </data>
+  <data name="LocateQuest" xml:space="preserve">
+    <value>在地图上标出</value>
+  </data>
+  <data name="ClearQuestLocation" xml:space="preserve">
+    <value>取消标出</value>
+  </data>
+  <data name="QuestSummary" xml:space="preserve">
+    <value>共 {0} 个任务，匹配 {1} 个</value>
+  </data>
+  <data name="MissingQuestData" xml:space="preserve">
+    <value>没有找到 tasks.tsv（放在程序目录下）</value>
+  </data>
+  <data name="NoMatchingQuests" xml:space="preserve">
+    <value>没有匹配的任务</value>
+  </data>
+  <data name="TraderLabel" xml:space="preserve">
+    <value>商人：</value>
+  </data>
+  <data name="MapLabel" xml:space="preserve">
+    <value>      地图：</value>
+  </data>
+  <data name="LevelLabel" xml:space="preserve">
+    <value>      等级：</value>
+  </data>
+  <data name="LoyaltyLabel" xml:space="preserve">
+    <value>      好感：LL</value>
+  </data>
+  <data name="UnlockLabel" xml:space="preserve">
+    <value>解锁：</value>
+  </data>
+  <data name="NoteLabel" xml:space="preserve">
+    <value>备注：</value>
+  </data>
+  <data name="RequiredItems" xml:space="preserve">
+    <value>物品 / 钥匙需求</value>
+  </data>
+  <data name="QuestObjectives" xml:space="preserve">
+    <value>任务目标</value>
+  </data>
+  <data name="NoObjectives" xml:space="preserve">
+    <value>  （无）</value>
+  </data>
+  <data name="PrerequisiteQuests" xml:space="preserve">
+    <value>前置任务：</value>
+  </data>
+  <data name="CollectionWindowTitle" xml:space="preserve">
+    <value>物品收集 — Tarkov MiniMap</value>
+  </data>
+  <data name="AllSources" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="QuestSource" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="HideoutSource" xml:space="preserve">
+    <value>藏身处</value>
+  </data>
+  <data name="FoundInRaidOnly" xml:space="preserve">
+    <value>只看战局中找到（FIR）需求</value>
+  </data>
+  <data name="CollectionDescription" xml:space="preserve">
+    <value>Season Wiki Collection 快照：任务与藏身处每条需求独立计数；数据及进度均在本机离线使用。</value>
+  </data>
+  <data name="SourceRequirement" xml:space="preserve">
+    <value>来源需求</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="CollectedCount" xml:space="preserve">
+    <value>已收集数量</value>
+  </data>
+  <data name="CollectionSummary" xml:space="preserve">
+    <value>显示 {0} / {1} 条需求　|　总进度 {2} / {3}</value>
+  </data>
+  <data name="NoMatchingRequirements" xml:space="preserve">
+    <value>没有符合条件的需求。</value>
+  </data>
+  <data name="SelectRequirement" xml:space="preserve">
+    <value>选择左侧一条需求，查看来源与要求数量。</value>
+  </data>
+  <data name="SourceLabel" xml:space="preserve">
+    <value>来源：</value>
+  </data>
+  <data name="SeasonCollection" xml:space="preserve">
+    <value> · Wiki Collection Season 模式</value>
+  </data>
+  <data name="RequiredQuantityLabel" xml:space="preserve">
+    <value>需求数量：</value>
+  </data>
+  <data name="FoundInRaidLabel" xml:space="preserve">
+    <value>战局中找到（FIR）：</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="NotRequired" xml:space="preserve">
+    <value>否 / 未要求</value>
+  </data>
+  <data name="PrestigeLevelLabel" xml:space="preserve">
+    <value>Prestige 等级：</value>
+  </data>
+  <data name="RequirementLevelLabel" xml:space="preserve">
+    <value>等级：</value>
+  </data>
+  <data name="ItemIdLabel" xml:space="preserve">
+    <value>物品 ID：</value>
+  </data>
+  <data name="QuestIdLabel" xml:space="preserve">
+    <value>任务 ID：</value>
+  </data>
+  <data name="ModuleIdLabel" xml:space="preserve">
+    <value>模块 ID：</value>
+  </data>
+  <data name="GroupIdLabel" xml:space="preserve">
+    <value>需求组 ID：</value>
+  </data>
+  <data name="RelatedSearchText" xml:space="preserve">
+    <value>关联搜索文本</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>（无）</value>
+  </data>
+  <data name="RequirementKeyLabel" xml:space="preserve">
+    <value>需求记录 key：</value>
+  </data>
+  <data name="ProgressSaved" xml:space="preserve">
+    <value>已保存到本机 AppData</value>
+  </data>
+  <data name="ProgressSaveFailed" xml:space="preserve">
+    <value>保存失败；当前数量仍保留在窗口内</value>
+  </data>
+  <data name="ProgressSaveFailedHint" xml:space="preserve">
+    <value>无法保存本地收集进度。当前窗口中的数量仍然保留，但关闭程序后可能丢失。&#13;&#10;&#13;&#10;</value>
+  </data>
+  <data name="SaveFailedTitle" xml:space="preserve">
+    <value>物品收集 — 保存失败</value>
+  </data>
+  <data name="ApplicationDirectoryMissing" xml:space="preserve">
+    <value>应用程序目录为空。</value>
+  </data>
+  <data name="AppDataMissing" xml:space="preserve">
+    <value>无法确定本地 AppData 目录。</value>
+  </data>
+  <data name="CollectionDataMissing" xml:space="preserve">
+    <value>缺少 Collection 数据文件。请将 {0} 放在程序 EXE 同一目录。</value>
+  </data>
+  <data name="UnsupportedCollectionData" xml:space="preserve">
+    <value>Collection 数据 schema/mode 不受支持：</value>
+  </data>
+  <data name="CollectionHeaderMissing" xml:space="preserve">
+    <value>Collection TSV 没有字段头：</value>
+  </data>
+  <data name="CollectionInvalidColumn" xml:space="preserve">
+    <value>Collection TSV 有空白或重复字段名：</value>
+  </data>
+  <data name="CollectionColumnMissing" xml:space="preserve">
+    <value>Collection TSV 缺少字段：</value>
+  </data>
+  <data name="CollectionLine" xml:space="preserve">
+    <value>Collection TSV 第 </value>
+  </data>
+  <data name="CollectionBadColumnCount" xml:space="preserve">
+    <value> 行列数不正确。</value>
+  </data>
+  <data name="CollectionInvalidFir" xml:space="preserve">
+    <value> 行 fir 必须是 0 或 1。</value>
+  </data>
+  <data name="CollectionInvalidCollector" xml:space="preserve">
+    <value> 行 collector 必须是 0 或 1。</value>
+  </data>
+  <data name="CollectionMissingKey" xml:space="preserve">
+    <value> 行没有原始 key。</value>
+  </data>
+  <data name="CollectionDuplicateSourceKey" xml:space="preserve">
+    <value>Collection TSV 出现重复原始 key：</value>
+  </data>
+  <data name="CollectionInvalidQuantity" xml:space="preserve">
+    <value> 行 needed 必须是正整数。</value>
+  </data>
+  <data name="CollectionInvalidSource" xml:space="preserve">
+    <value> 行 source 不在支持范围内。</value>
+  </data>
+  <data name="CollectionDuplicateProgressKey" xml:space="preserve">
+    <value>Collection TSV 出现重复稳定进度 key：</value>
+  </data>
+  <data name="UnsupportedProgressData" xml:space="preserve">
+    <value>本地 Collection 进度文件版本或模式不受支持：</value>
+  </data>
+  <data name="InvalidProgressHeader" xml:space="preserve">
+    <value>本地 Collection 进度文件表头无效：</value>
+  </data>
+  <data name="MissingProgressHeader" xml:space="preserve">
+    <value>本地 Collection 进度文件缺少 schema 或字段头：</value>
+  </data>
+  <data name="InvalidProgressFormat" xml:space="preserve">
+    <value>本地 Collection 进度文件格式无效：</value>
+  </data>
+  <data name="DuplicateProgressKey" xml:space="preserve">
+    <value>本地 Collection 进度文件包含重复 key：</value>
+  </data>
+  <data name="InvalidProgressQuantity" xml:space="preserve">
+    <value>本地 Collection 进度文件含无效数量：</value>
+  </data>
+  <data name="InvalidProgressPath" xml:space="preserve">
+    <value>本地 Collection 进度路径无效。</value>
+  </data>
+  <data name="ReservedKeySeparator" xml:space="preserve">
+    <value>Collection key 字段包含保留分隔符 |。</value>
+  </data>
+  <data name="CollectedCountRange" xml:space="preserve">
+    <value>已收集数量（0–{0:N0}）</value>
+  </data>
+  <data name="LanguageMenu" xml:space="preserve">
+    <value>语言 / Language</value>
+  </data>
+  <data name="SystemLanguage" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+</root>
