@@ -26,13 +26,13 @@
 2. 在游戏中使用无边框窗口。如果程序未找到目录，从托盘的「文件夹设置」选择游戏的 Screenshots 和 Logs 文件夹。
 3. 进图时会尝试自动切图。按游戏自己的截图键更新位置和朝向。按 **Ctrl+Alt+M** 显示或隐藏小地图。
 
-地图和标记的来源说明见运行包内的《使用说明》。
+离线任务搜索的任务资料来自 [EFTarkov.com](https://www.eftarkov.com/)。地图和标记的来源说明见运行包内的《使用说明》。
 
 ## English
 
 An offline Windows minimap for Escape from Tarkov with automatic map switching from local game logs, position and heading updates from in-game screenshot filenames, **offline quest search**, quest map markers, and item collection tracking.
 
-Download the [multilingual edition](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/download/v1.3.0/TarkovMiniMap-Lite-v1.3.0-Windows-x64-Multilingual.zip), extract the full folder, and run `TarkovMiniMapLite.exe`. Use borderless window mode and select the game's Screenshots and Logs folders from the tray menu if needed. Press **Ctrl+Alt+Q** for quest search or **Ctrl+Alt+M** to toggle the overlay. Use **Language / 语言** in the tray menu to change the interface language. Data without translations is shown in its original language.
+Download the [multilingual edition](https://github.com/oblivionforai-stack/TarkovMiniMap-Lite/releases/download/v1.3.0/TarkovMiniMap-Lite-v1.3.0-Windows-x64-Multilingual.zip), extract the full folder, and run `TarkovMiniMapLite.exe`. Use borderless window mode and select the game's Screenshots and Logs folders from the tray menu if needed. Press **Ctrl+Alt+Q** for quest search or **Ctrl+Alt+M** to toggle the overlay. Use **Language / 语言** in the tray menu to change the interface language. Data without translations is shown in its original language. Quest data comes from [EFTarkov.com](https://www.eftarkov.com/).
 
 ## 构建与自测
 
